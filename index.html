@@ -1,0 +1,359 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Social Media Post</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background: #0d0d0d;
+            font-family: Arial, Helvetica, sans-serif;
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 20px;
+        }
+
+        /* Main post card */
+        .post-card {
+            width: 100%;
+            max-width: 900px;
+            padding: 35px;
+            border: 1.5px solid rgba(255,255,255,0.65);
+            border-radius: 35px;
+            color: white;
+        }
+
+        /* Profile section */
+        .profile {
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-start;
+        }
+
+        .profile-info {
+            display: flex;
+            align-items: center;
+            gap: 18px;
+        }
+
+        /* Profile picture */
+        .avatar {
+    width: 85px;
+            height: 85px;
+            border-radius: 50%;
+            overflow: hidden;
+            flex-shrink: 0;
+            background: white;
+        }
+
+        .avatar img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            object-position: center;
+            border-radius: 50%;
+        }
+
+        /* Username */
+        .username {
+            font-size: 24px;
+            font-weight: bold;
+            display: flex;
+            align-items: center;
+            gap: 7px;
+        }
+
+        .verified {
+            background: #1d9bf0;
+            color: white;
+            width: 23px;
+            height: 23px;
+            border-radius: 50%;
+            display: inline-flex;
+            justify-content: center;
+            align-items: center;
+            font-size: 14px;
+        }
+
+        .handle {
+            color: #80caff;
+            font-size: 21px;
+            margin-top: 7px;
+        }
+
+        /* Three dots */
+        .more {
+            font-size: 30px;
+            letter-spacing: 3px;
+            cursor: pointer;
+        }
+
+        /* Post content */
+        .post-content {
+            margin-top: 45px;
+        }
+
+        .post-content h1 {
+            font-size: 42px;
+            font-weight: bold;
+            margin-bottom: 35px;
+        }
+
+        /* Post details */
+        .post-details {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            flex-wrap: wrap;
+            color: #d7eaff;
+            font-size: 21px;
+        }
+
+        .views {
+            font-weight: bold;
+        }
+
+        /* Horizontal line */
+        .divider {
+            height: 1.5px;
+            background: rgba(255,255,255,0.65);
+            margin: 28px 0;
+        }
+
+        /* Engagement section */
+        .engagement {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .engagement-item {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            color: #d9eaff;
+            font-size: 19px;
+        }
+
+        .engagement-item button {
+            background: none;
+            border: none;
+            color: white;
+            cursor: pointer;
+            display: flex;
+            align-items: center;
+        }
+
+        .engagement-item svg {
+            width: 29px;
+            height: 29px;
+            stroke: white;
+            fill: none;
+            stroke-width: 2.5;
+            stroke-linecap: round;
+            stroke-linejoin: round;
+        }
+
+        /* Hover effects */
+        .like-btn.liked svg {
+            fill: #f04470;
+            stroke: #f04470;
+        }
+
+        .bookmark-btn.saved svg {
+            fill: #80caff;
+            stroke: #80caff;
+        }
+
+        .engagement-item button:hover {
+            opacity: 0.7;
+        }
+
+        /* Responsive design */
+        @media (max-width: 600px) {
+            .post-card {
+                padding: 22px;
+                border-radius: 25px;
+            }
+
+            .avatar {
+                width: 60px;
+                height: 60px;
+            }
+
+            .avatar svg {
+                width: 43px;
+                height: 48px;
+            }
+
+            .username {
+                font-size: 18px;
+            }
+
+            .handle {
+                font-size: 16px;
+            }
+
+            .post-content {
+                margin-top: 35px;
+            }
+
+            .post-content h1 {
+                font-size: 32px;
+            }
+
+            .post-details {
+                font-size: 14px;
+            }
+
+            .engagement-item {
+                gap: 5px;
+                font-size: 14px;
+            }
+
+            .engagement-item svg {
+                width: 22px;
+                height: 22px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="post-card">
+
+        <!-- PROFILE SECTION -->
+        <div class="profile">
+
+            <div class="profile-info">
+
+                <div class="avatar">
+    <img src="image/profile.jpg" alt="Coder profile picture">
+</div>
+
+                <div>
+                    <div class="username">
+                        David
+
+                        <span class="verified">✓</span>
+                    </div>
+
+                    <div class="handle">@David</div>
+                </div>
+
+            </div>
+
+            <div class="more">•••</div>
+
+        </div>
+
+
+        <!-- POST CONTENT -->
+        <div class="post-content">
+
+            <h1> let chat for fun</h1>
+
+            <div class="post-details">
+                <span>12:29 PM</span>
+                <span>·</span>
+                <span>Nov 25, 2026</span>
+                <span>·</span>
+                <span class="views">124.8K Views</span>
+            </div>
+
+        </div>
+
+
+        <div class="divider"></div>
+
+
+        <!-- ENGAGEMENT BUTTONS -->
+        <div class="engagement">
+
+            <!-- Comments -->
+            <div class="engagement-item">
+
+                <button aria-label="Comments">
+                    <svg viewBox="0 0 24 24">
+                        <path d="M21 11.5a8.4 8.4 0 0 1-.9 3.8
+                        8.5 8.5 0 0 1-7.6 4.7
+                        8.4 8.4 0 0 1-3.8-.9L3 21l1.9-5.7
+                        a8.4 8.4 0 0 1-.9-3.8
+                        8.5 8.5 0 0 1 4.7-7.6
+                        8.4 8.4 0 0 1 3.8-.9h.5
+                        a8.5 8.5 0 0 1 8 8v.5Z"/>
+                    </svg>
+                </button>
+
+                <span>56</span>
+
+            </div>
+
+
+            <!-- Reposts -->
+            <div class="engagement-item">
+
+                <button aria-label="Repost">
+                    <svg viewBox="0 0 24 24">
+                        <path d="m17 1 4 4-4 4"/>
+                        <path d="M3 11V9a4 4 0 0 1 4-4h14"/>
+                        <path d="m7 23-4-4 4-4"/>
+                        <path d="M21 13v2a4 4 0 0 1-4 4H3"/>
+                    </svg>
+                </button>
+
+                <span>2K</span>
+
+            </div>
+
+
+            <!-- Likes -->
+            <div class="engagement-item">
+
+                <button class="like-btn" id="likeBtn" aria-label="Like post">
+                    <svg viewBox="0 0 24 24">
+                        <path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7
+                        l-1.1-1.1a5.5 5.5 0 0 0-7.8 7.8
+                        l1.1 1.1L12 21l7.8-7.5 1.1-1.1
+                        a5.5 5.5 0 0 0-.1-7.8Z"/>
+                    </svg>
+                </button>
+
+                <span id="likeCount">8.3K</span>
+
+            </div>
+
+
+            <!-- Bookmarks -->
+            <div class="engagement-item">
+
+                <button class="bookmark-btn" id="bookmarkBtn" aria-label="Bookmark post">
+                    <svg viewBox="0 0 24 24">
+                        <path d="M6 3h12v18l-6-4-6 4V3Z"/>
+                    </svg>
+                </button>
+
+                <span>113</span>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <script src="app.js"></script>
+
+</body>
+</html>
